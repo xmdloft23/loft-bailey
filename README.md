@@ -10,7 +10,7 @@ Built for raw performance, absolute stability, and next-level rich messaging.
 
 [![NPM Version](https://img.shields.io/npm/v/@loftxmd/loft-bailey?style=for-the-badge&color=blue)](https://www.npmjs.com/package/@loftxmd/loft-bailey)
 [![Node Version](https://img.shields.io/badge/Node.js-%3E%3D20-green?style=for-the-badge&logo=node.js)](https://nodejs.org/)
-[![License](https://img.shields.io/badge/License-ISC-purple?style=for-the-badge)]()
+[![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)]()
 
 </div>
 
@@ -38,7 +38,7 @@ Replace your existing Baileys dependency without changing a single require path:
 
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "npm:@loftxmd/loft-bailey@1.0.0"
+  "@whiskeysockets/baileys": "npm:@loftxmd/loft-bailey@1.0.2"
 }
 ```
 
@@ -49,15 +49,14 @@ The AIRich Engine
 Zero setup. Zero friction. Just import and deploy.
 
 ```javascript
-const makeWASocket = require('@loftxmd/loft-bailey');
-const { AIRich, richSupported } = require('@loftxmd/loft-bailey');
+import makeWASocket, { AIRich, richSupported } from '@loftxmd/loft-bailey';
 
 const sock = makeWASocket({ /* your config */ });
 
 if (richSupported()) {
     const rich = new AIRich(sock)
         .addText('System Online. Welcome to LOFT BAILEY.');
-        
+
     await rich.send(jid);
 }
 ```
@@ -77,7 +76,7 @@ Everything you need to dominate the UI:
 Quick Start
 
 ```javascript
-const { default: makeWASocket, useMultiFileAuthState } = require('@loftxmd/loft-bailey');
+import makeWASocket, { useMultiFileAuthState } from '@loftxmd/loft-bailey';
 
 async function startBot() {
     const { state, saveCreds } = await useMultiFileAuthState('auth_info');
