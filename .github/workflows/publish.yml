@@ -22,4 +22,20 @@ jobs:
 
       - run: npm install -g npm@latest
 
+      - name: Verify release version
+        if: github.event_name == 'release'
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          VERSION="$(node -p "require('./package.json').version")"
+          if [ "$TAG" != "$VERSION" ]; then
+            echo "Release tag ($TAG) does not match package.json version ($VERSION)"
+            exit 1
+          fi
+
+      - name: Install dependencies
+        run: npm install --ignore-scripts --omit=optional --no-audit --no-fund
+
+      - name: Run tests
+        run: npm test
+
       - run: npm publish --provenance
