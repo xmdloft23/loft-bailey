@@ -8,7 +8,7 @@ Built for raw performance, absolute stability, and next-level rich messaging.
 
 <br />
 
-[![NPM Version](https://img.shields.io/npm/v/@loftxmd/loft-bailey?style=for-the-badge&color=blue)](https://www.npmjs.com/package/@loftxmd/loft-bailey)
+[![NPM Version](https://img.shields.io/badge/npm-v1.0.3-blue?style=for-the-badge&logo=npm)](https://www.npmjs.com/package/@loftxmd/loft-bailey)
 [![Node Version](https://img.shields.io/badge/Node.js-%3E%3D20-green?style=for-the-badge&logo=node.js)](https://nodejs.org/)
 [![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)]()
 
@@ -30,7 +30,7 @@ Stop juggling multiple dependencies. LOFT BAILEY consolidates everything you nee
 ## Installation
 
 ```bash
-npm install @loftxmd/loft-bailey
+npm install @loftxmd/loft-bailey@1.0.3
 ```
 
 Drop-in Replacement:
