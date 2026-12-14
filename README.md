@@ -38,7 +38,7 @@ Replace your existing Baileys dependency without changing a single require path:
 
 ```json
 "dependencies": {
-  "@whiskeysockets/baileys": "npm:@loftxmd/loft-bailey@1.0.2"
+  "@whiskeysockets/baileys": "npm:@loftxmd/loft-bailey@1.0.3"
 }
 ```
 
